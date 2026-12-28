@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🏎️ WRO Global Challenger AI - Otonom Geleceğin, Sibernetik Zekanın ve Mühendislik Sanatının Mimarisi
 
 ![Project Banner](https://img.shields.io/badge/WRO-Future%20Engineers-0056D2?style=for-the-badge&logo=robot&logoColor=white)
